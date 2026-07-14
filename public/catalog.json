@@ -1,0 +1,4128 @@
+{
+  "source": "hf-collections",
+  "owner": "litert-community",
+  "collectionIndex": "https://huggingface.co/litert-community/collections",
+  "fetchedAt": "2026-07-14T00:48:04.119Z",
+  "categoryCount": 11,
+  "count": 271,
+  "categories": [
+    {
+      "id": "web-llm-models",
+      "slug": "litert-community/web-llm-models-68c1d5e66b5461ef41bc4943",
+      "title": "Web LLM Models",
+      "description": "LiteRT models that can run on the Web",
+      "url": "https://huggingface.co/collections/litert-community/web-llm-models",
+      "position": 0
+    },
+    {
+      "id": "web-classical-models",
+      "slug": "litert-community/web-classical-models-6a1fc1ba70a35860474350ad",
+      "title": "Web Classical Models",
+      "description": "Classical Models",
+      "url": "https://huggingface.co/collections/litert-community/web-classical-models",
+      "position": 1
+    },
+    {
+      "id": "vision-models",
+      "slug": "litert-community/vision-models-6a5497da38dd853d17d54e7c",
+      "title": "Vision models",
+      "description": "Vision models for LiteRT: image classification, detection, segmentation, keypoints, depth, OCR, enhancement, and zero-shot vision encoders.",
+      "url": "https://huggingface.co/collections/litert-community/vision-models",
+      "position": 2
+    },
+    {
+      "id": "image-classification-models",
+      "slug": "litert-community/image-classification-models-69fd6889e6f7aee9ca784094",
+      "title": "Image Classification Models",
+      "description": "LiteRT image-classification models from litert-community.",
+      "url": "https://huggingface.co/collections/litert-community/image-classification-models",
+      "position": 3
+    },
+    {
+      "id": "audio",
+      "slug": "litert-community/audio-6a5497daf667cb41db10a137",
+      "title": "Audio",
+      "description": "Audio models for LiteRT: speech recognition (ASR), text-to-speech, keyword spotting, and audio codecs.",
+      "url": "https://huggingface.co/collections/litert-community/audio",
+      "position": 4
+    },
+    {
+      "id": "asr",
+      "slug": "litert-community/asr-6a0ff5480d2281368b3255e2",
+      "title": "ASR",
+      "description": "Automatic Speech Recognition Models",
+      "url": "https://huggingface.co/collections/litert-community/asr",
+      "position": 5
+    },
+    {
+      "id": "genai",
+      "slug": "litert-community/genai-6a5497c88e9a6de9e0ee2ee8",
+      "title": "GenAI",
+      "description": "Generative AI on device: LLMs, VLMs, audio-LMs (speech LMs), embeddings, and text-to-image — LiteRT / LiteRT-LM ready.",
+      "url": "https://huggingface.co/collections/litert-community/genai",
+      "position": 6
+    },
+    {
+      "id": "multi-modality-models",
+      "slug": "litert-community/multi-modality-models-68c1cf1b4dfe35b02795142e",
+      "title": "Multi-Modality Models",
+      "description": "LiteRT models that support multi-modality",
+      "url": "https://huggingface.co/collections/litert-community/multi-modality-models",
+      "position": 7
+    },
+    {
+      "id": "gemma-family",
+      "slug": "litert-community/gemma-family-68c1cd9c54fc1e0c9c759ccc",
+      "title": "Gemma Family",
+      "description": "LiteRT models in the Gemma Family",
+      "url": "https://huggingface.co/collections/litert-community/gemma-family",
+      "position": 8
+    },
+    {
+      "id": "qwen-family",
+      "slug": "litert-community/qwen-family-693b10a1c1288260fd150dca",
+      "title": "Qwen Family",
+      "description": "LiteRT models in the Qwen Family",
+      "url": "https://huggingface.co/collections/litert-community/qwen-family",
+      "position": 9
+    },
+    {
+      "id": "community-contribution",
+      "slug": "litert-community/community-contribution-6a2c2fadca24cd94cb3325f3",
+      "title": "Community Contribution",
+      "description": "Collection to host models submitted by community contributors .   See contribution  guidelines for details.",
+      "url": "https://huggingface.co/collections/litert-community/community-contribution",
+      "position": 10
+    }
+  ],
+  "models": [
+    {
+      "id": "litert-community/gemma-4-E2B-it-litert-lm",
+      "name": "gemma-4-E2B-it-litert-lm",
+      "task": "text-generation",
+      "file": "gemma-4-E2B-it-web.litertlm",
+      "size": 2900000000,
+      "downloads": 1147408,
+      "categories": [
+        "web-llm-models",
+        "genai",
+        "multi-modality-models",
+        "gemma-family"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/gemma-4-E4B-it-litert-lm",
+      "name": "gemma-4-E4B-it-litert-lm",
+      "task": "text-generation",
+      "file": "gemma-4-E4B-it-web.litertlm",
+      "size": 5500000000,
+      "downloads": 374050,
+      "categories": [
+        "web-llm-models",
+        "genai",
+        "multi-modality-models",
+        "gemma-family"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/Qwen2.5-1.5B-Instruct",
+      "name": "Qwen2.5-1.5B-Instruct",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 93104,
+      "categories": [
+        "genai",
+        "qwen-family"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/DeepSeek-R1-Distill-Qwen-1.5B",
+      "name": "DeepSeek-R1-Distill-Qwen-1.5B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 76730,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Qwen3-0.6B",
+      "name": "Qwen3-0.6B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 38828,
+      "categories": [
+        "genai",
+        "qwen-family"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/SmolLM2-360M-Instruct",
+      "name": "SmolLM2-360M-Instruct",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 24211,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Phi-4-mini-instruct",
+      "name": "Phi-4-mini-instruct",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 14792,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "google/functiongemma-270m-it",
+      "name": "functiongemma-270m-it",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 14780,
+      "categories": [
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "manual",
+      "category": "gemma-family"
+    },
+    {
+      "id": "litert-community/Qwen2.5-0.5B-Instruct",
+      "name": "Qwen2.5-0.5B-Instruct",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 14572,
+      "categories": [
+        "genai",
+        "qwen-family"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/gemma-4-12B-it-litert-lm",
+      "name": "gemma-4-12B-it-litert-lm",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 11785,
+      "categories": [
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Gemma3-1B-IT",
+      "name": "Gemma3-1B-IT",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 11363,
+      "categories": [
+        "web-llm-models",
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/Qwen3-4B",
+      "name": "Qwen3-4B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 8569,
+      "categories": [
+        "genai",
+        "qwen-family"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "google/gemma-3n-E2B-it-litert-lm",
+      "name": "gemma-3n-E2B-it-litert-lm",
+      "task": "text-generation",
+      "file": "gemma-3n-E2B-it-int4-Web.litertlm",
+      "size": 0,
+      "downloads": 6276,
+      "categories": [
+        "web-llm-models",
+        "multi-modality-models",
+        "gemma-family"
+      ],
+      "webArtifact": true,
+      "gated": "manual",
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/SmolLM2-135M-Instruct",
+      "name": "SmolLM2-135M-Instruct",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 4942,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "google/gemma-3n-E4B-it-litert-lm",
+      "name": "gemma-3n-E4B-it-litert-lm",
+      "task": "text-generation",
+      "file": "gemma-3n-E4B-it-int4-Web.litertlm",
+      "size": 0,
+      "downloads": 3065,
+      "categories": [
+        "web-llm-models",
+        "multi-modality-models",
+        "gemma-family"
+      ],
+      "webArtifact": true,
+      "gated": "manual",
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/gemma-3-270m-it",
+      "name": "gemma-3-270m-it",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 2627,
+      "categories": [
+        "web-llm-models",
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/SmolLM-135M-Instruct",
+      "name": "SmolLM-135M-Instruct",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 2228,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/FastVLM-0.5B",
+      "name": "FastVLM-0.5B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 2160,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/embeddinggemma-300m",
+      "name": "embeddinggemma-300m",
+      "task": "sentence-similarity",
+      "file": "embeddinggemma-300M_seq1024_mixed-precision.google.tensor_g5.tflite",
+      "size": 0,
+      "downloads": 2153,
+      "categories": [
+        "web-classical-models",
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": true,
+      "gated": "auto",
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/Gecko-110m-en",
+      "name": "Gecko-110m-en",
+      "task": "question-answering",
+      "file": "Gecko_1024_f32.tflite",
+      "size": 474655196,
+      "downloads": 1335,
+      "categories": [
+        "web-classical-models",
+        "genai"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/Ministral-3-3B-Instruct-2512",
+      "name": "Ministral-3-3B-Instruct-2512",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 1218,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Qwen3-1.7B",
+      "name": "Qwen3-1.7B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 1085,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/parakeet-tdt-0.6b-v3",
+      "name": "parakeet-tdt-0.6b-v3",
+      "task": "unknown",
+      "file": "parakeet_tdt_0.6b_v3_5s_f32.tflite",
+      "size": 2422415168,
+      "downloads": 1021,
+      "categories": [
+        "audio",
+        "asr"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/Qwen3-14B",
+      "name": "Qwen3-14B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 894,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Qwen3-8B",
+      "name": "Qwen3-8B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 614,
+      "categories": [
+        "genai",
+        "qwen-family"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/functiongemma-270m-ft-mobile-actions",
+      "name": "functiongemma-270m-ft-mobile-actions",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 604,
+      "categories": [
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Qwen3-4B-Instruct-2507",
+      "name": "Qwen3-4B-Instruct-2507",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 595,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/TinyLlama-1.1B-Chat-v1.0",
+      "name": "TinyLlama-1.1B-Chat-v1.0",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 587,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/FLUX.2-klein-4B-LiteRT",
+      "name": "FLUX.2-klein-4B-LiteRT",
+      "task": "text-to-image",
+      "file": "kc_double0.tflite",
+      "size": 738688720,
+      "downloads": 456,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Qwen3-4B-Thinking-2507",
+      "name": "Qwen3-4B-Thinking-2507",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 453,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/whisper-tiny",
+      "name": "whisper-tiny",
+      "task": "automatic-speech-recognition",
+      "file": "whisper_tiny_30s_f32.tflite",
+      "size": 150979184,
+      "downloads": 438,
+      "categories": [
+        "web-classical-models",
+        "audio",
+        "asr"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/DeepSeek-R1-Distill-Qwen-7B",
+      "name": "DeepSeek-R1-Distill-Qwen-7B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 408,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/VibeThinker-1.5B",
+      "name": "VibeThinker-1.5B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 301,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/parakeet-ctc-0.6b",
+      "name": "parakeet-ctc-0.6b",
+      "task": "automatic-speech-recognition",
+      "file": "parakeet_ctc_0.6b_5s_f32.tflite",
+      "size": 2348753728,
+      "downloads": 263,
+      "categories": [
+        "audio",
+        "asr"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/MobileNet-v2",
+      "name": "MobileNet-v2",
+      "task": "image-classification",
+      "file": "mobilenet_v2.tflite",
+      "size": 14079072,
+      "downloads": 246,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models",
+        "community-contribution"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/Qwen3-TTS-12Hz-0.6B-Base",
+      "name": "Qwen3-TTS-12Hz-0.6B-Base",
+      "task": "text-to-speech",
+      "file": "codec_decoder_fp32.tflite",
+      "size": 456820324,
+      "downloads": 224,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Z-Image-Turbo-LiteRT",
+      "name": "Z-Image-Turbo-LiteRT",
+      "task": "text-to-image",
+      "file": "qwen_enc.tflite",
+      "size": 3547652208,
+      "downloads": 220,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/MobileNet-v3-small",
+      "name": "MobileNet-v3-small",
+      "task": "image-classification",
+      "file": "mobilenet_v3_small.tflite",
+      "size": 10184432,
+      "downloads": 218,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/OLMo-2-1B-Instruct",
+      "name": "OLMo-2-1B-Instruct",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 211,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Qwen2.5-Coder-3B-Instruct",
+      "name": "Qwen2.5-Coder-3B-Instruct",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 206,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Qwen3-0.6B-int4",
+      "name": "Qwen3-0.6B-int4",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 203,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Qwen3-ASR-0.6B",
+      "name": "Qwen3-ASR-0.6B",
+      "task": "automatic-speech-recognition",
+      "file": "qwen3_asr_0.6b_5s_f32.tflite",
+      "size": 3132649872,
+      "downloads": 183,
+      "categories": [
+        "asr",
+        "genai"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "asr"
+    },
+    {
+      "id": "litert-community/MobileNet-v3-large",
+      "name": "MobileNet-v3-large",
+      "task": "image-classification",
+      "file": "mobilenet_v3_large.tflite",
+      "size": 21924224,
+      "downloads": 169,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/VibeThinker-3B",
+      "name": "VibeThinker-3B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 162,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/resnet50",
+      "name": "resnet50",
+      "task": "image-classification",
+      "file": "resnet50.tflite",
+      "size": 102000000,
+      "downloads": 138,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/TinySwallow-1.5B-Instruct",
+      "name": "TinySwallow-1.5B-Instruct",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 137,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/efficientnet_b0",
+      "name": "efficientnet_b0",
+      "task": "image-classification",
+      "file": "efficientnet_b0.tflite",
+      "size": 21319488,
+      "downloads": 134,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/whisper-base",
+      "name": "whisper-base",
+      "task": "automatic-speech-recognition",
+      "file": "whisper_base_30s_f32.tflite",
+      "size": 290082636,
+      "downloads": 126,
+      "categories": [
+        "web-classical-models",
+        "audio"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/resnet18",
+      "name": "resnet18",
+      "task": "image-classification",
+      "file": "resnet18.tflite",
+      "size": 46750944,
+      "downloads": 118,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/Qwen2-0.5B-Instruct",
+      "name": "Qwen2-0.5B-Instruct",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 117,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/moonshine-tiny",
+      "name": "moonshine-tiny",
+      "task": "automatic-speech-recognition",
+      "file": "moonshine_tiny_5s_f32.tflite",
+      "size": 109373140,
+      "downloads": 116,
+      "categories": [
+        "web-classical-models",
+        "audio",
+        "asr"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/Phi-4-mini-reasoning",
+      "name": "Phi-4-mini-reasoning",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 106,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/SmolVLM2-500M",
+      "name": "SmolVLM2-500M",
+      "task": "image-text-to-text",
+      "file": null,
+      "size": 0,
+      "downloads": 105,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/resnet101",
+      "name": "resnet101",
+      "task": "image-classification",
+      "file": "resnet101.tflite",
+      "size": 171000000,
+      "downloads": 98,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/Matcha-TTS",
+      "name": "Matcha-TTS",
+      "task": "text-to-speech",
+      "file": "dp_g2p_matcha_fp16.tflite",
+      "size": 25785872,
+      "downloads": 96,
+      "categories": [
+        "audio"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/lraspp_mobilenet_v3_large",
+      "name": "lraspp_mobilenet_v3_large",
+      "task": "image-segmentation",
+      "file": "lraspp_mobilenet_v3_large.tflite",
+      "size": 12880272,
+      "downloads": 94,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/SmolLM3-3B",
+      "name": "SmolLM3-3B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 94,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/alexnet",
+      "name": "alexnet",
+      "task": "image-classification",
+      "file": "alexnet.tflite",
+      "size": 244416200,
+      "downloads": 84,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/densenet121",
+      "name": "densenet121",
+      "task": "image-classification",
+      "file": "densenet121.tflite",
+      "size": 31989200,
+      "downloads": 83,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/convnext_tiny",
+      "name": "convnext_tiny",
+      "task": "image-classification",
+      "file": "convnext_tiny.tflite",
+      "size": 114371008,
+      "downloads": 82,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/DM-Count-Crowd-LiteRT",
+      "name": "DM-Count-Crowd-LiteRT",
+      "task": "image-to-image",
+      "file": "dmcount.tflite",
+      "size": 86027724,
+      "downloads": 81,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/SAM2.1-Hiera-Tiny-Mask-Decoder",
+      "name": "SAM2.1-Hiera-Tiny-Mask-Decoder",
+      "task": "mask-generation",
+      "file": "sam2_tiny_mask_decoder_fp16.tflite",
+      "size": 16957984,
+      "downloads": 80,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/resnet34",
+      "name": "resnet34",
+      "task": "image-classification",
+      "file": "resnet34.tflite",
+      "size": 83608000,
+      "downloads": 79,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/efficientnet_b1",
+      "name": "efficientnet_b1",
+      "task": "image-classification",
+      "file": "efficientnet_b1.tflite",
+      "size": 31132320,
+      "downloads": 78,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/InternVL3-2B",
+      "name": "InternVL3-2B",
+      "task": "image-text-to-text",
+      "file": null,
+      "size": 0,
+      "downloads": 78,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/squeezenet1_1",
+      "name": "squeezenet1_1",
+      "task": "image-classification",
+      "file": "squeezenet1_1.tflite",
+      "size": 4954960,
+      "downloads": 76,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/UniSal-Saliency-LiteRT",
+      "name": "UniSal-Saliency-LiteRT",
+      "task": "image-segmentation",
+      "file": "unisal_fp16.tflite",
+      "size": 6532768,
+      "downloads": 75,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/RTMPose-Hand-LiteRT",
+      "name": "RTMPose-Hand-LiteRT",
+      "task": "keypoint-detection",
+      "file": "rtmhand_fp16.tflite",
+      "size": 27827248,
+      "downloads": 74,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/resnet152",
+      "name": "resnet152",
+      "task": "image-classification",
+      "file": "resnet152.tflite",
+      "size": 230000000,
+      "downloads": 73,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/beit_base_patch16_224",
+      "name": "beit_base_patch16_224",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 350019648,
+      "downloads": 71,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/efficientnet_b6",
+      "name": "efficientnet_b6",
+      "task": "image-classification",
+      "file": "efficientnet_b6.tflite",
+      "size": 172425892,
+      "downloads": 71,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/real-esrgan-x4v3-litert",
+      "name": "real-esrgan-x4v3-litert",
+      "task": "image-to-image",
+      "file": "realesr_general_x4v3.tflite",
+      "size": 3549456,
+      "downloads": 71,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/yolox-m-litert",
+      "name": "yolox-m-litert",
+      "task": "object-detection",
+      "file": "yolox_m.tflite",
+      "size": 51042192,
+      "downloads": 71,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/Qwen2-VL-2B",
+      "name": "Qwen2-VL-2B",
+      "task": "image-text-to-text",
+      "file": null,
+      "size": 0,
+      "downloads": 71,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/CLIPSeg-rd64-LiteRT",
+      "name": "CLIPSeg-rd64-LiteRT",
+      "task": "image-segmentation",
+      "file": "clipseg_decoder.tflite",
+      "size": 4547844,
+      "downloads": 69,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/FunctionGemma_270M_Mobile_Actions",
+      "name": "FunctionGemma_270M_Mobile_Actions",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 69,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/TIGER-DnR-LiteRT",
+      "name": "TIGER-DnR-LiteRT",
+      "task": "audio-to-audio",
+      "file": "tiger_dialog_fp16.tflite",
+      "size": 16116992,
+      "downloads": 68,
+      "categories": [
+        "audio"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/efficientnet_b2",
+      "name": "efficientnet_b2",
+      "task": "image-classification",
+      "file": "efficientnet_b2.tflite",
+      "size": 36661648,
+      "downloads": 67,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/coat_lite_tiny",
+      "name": "coat_lite_tiny",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 23044560,
+      "downloads": 66,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/LLaVA-OneVision-0.5B",
+      "name": "LLaVA-OneVision-0.5B",
+      "task": "image-text-to-text",
+      "file": null,
+      "size": 0,
+      "downloads": 66,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/efficientnet_v2_m",
+      "name": "efficientnet_v2_m",
+      "task": "image-classification",
+      "file": "efficientnet_v2_m.tflite",
+      "size": 216751252,
+      "downloads": 65,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/caformer_s18",
+      "name": "caformer_s18",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 105570624,
+      "downloads": 63,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/efficientnet_v2_s",
+      "name": "efficientnet_v2_s",
+      "task": "image-classification",
+      "file": "efficientnet_v2_s.tflite",
+      "size": 85642352,
+      "downloads": 63,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/Kokoro-82M",
+      "name": "Kokoro-82M",
+      "task": "text-to-speech",
+      "file": "kokoro_82m_fixedlen_fp32.tflite",
+      "size": 337596032,
+      "downloads": 63,
+      "categories": [
+        "audio"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/Qwen2-1.5B-Instruct",
+      "name": "Qwen2-1.5B-Instruct",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 63,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/SAM2.1-Hiera-Tiny-Image-Encoder",
+      "name": "SAM2.1-Hiera-Tiny-Image-Encoder",
+      "task": "image-feature-extraction",
+      "file": "sam2_tiny_image_encoder_fp16.tflite",
+      "size": 80223280,
+      "downloads": 61,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/efficientnet_b3",
+      "name": "efficientnet_b3",
+      "task": "image-classification",
+      "file": "efficientnet_b3.tflite",
+      "size": 49163448,
+      "downloads": 60,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/efficientnet_b5",
+      "name": "efficientnet_b5",
+      "task": "image-classification",
+      "file": "efficientnet_b5.tflite",
+      "size": 121827332,
+      "downloads": 60,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/functiongemma-270m-ft-tiny-garden",
+      "name": "functiongemma-270m-ft-tiny-garden",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 60,
+      "categories": [
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/convnext_base",
+      "name": "convnext_base",
+      "task": "image-classification",
+      "file": "convnext_base.tflite",
+      "size": 354619356,
+      "downloads": 59,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/MediaPipe-Selfie-Segmentation",
+      "name": "MediaPipe-Selfie-Segmentation",
+      "task": "unknown",
+      "file": "selfie_multiclass.tflite",
+      "size": 16371837,
+      "downloads": 59,
+      "categories": [
+        "web-classical-models",
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/efficientnet_v2_l",
+      "name": "efficientnet_v2_l",
+      "task": "image-classification",
+      "file": "efficientnet_v2_l.tflite",
+      "size": 474117124,
+      "downloads": 58,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/U-2-Net",
+      "name": "U-2-Net",
+      "task": "image-segmentation",
+      "file": "u2net_fp16.tflite",
+      "size": 88230272,
+      "downloads": 58,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/efficientnet_b7",
+      "name": "efficientnet_b7",
+      "task": "image-classification",
+      "file": "efficientnet_b7.tflite",
+      "size": 265642272,
+      "downloads": 57,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/googlenet",
+      "name": "googlenet",
+      "task": "image-classification",
+      "file": "googlenet.tflite",
+      "size": 26506592,
+      "downloads": 57,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/shufflenet_v2_x1_5",
+      "name": "shufflenet_v2_x1_5",
+      "task": "image-classification",
+      "file": "shufflenet_v2_x1_5.tflite",
+      "size": 14166044,
+      "downloads": 57,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/xfeat-litert",
+      "name": "xfeat-litert",
+      "task": "keypoint-detection",
+      "file": "xfeat.tflite",
+      "size": 1414480,
+      "downloads": 55,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/cait_xxs24_224",
+      "name": "cait_xxs24_224",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 48097200,
+      "downloads": 54,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/convnext_large",
+      "name": "convnext_large",
+      "task": "image-classification",
+      "file": "convnext_large.tflite",
+      "size": 791216604,
+      "downloads": 54,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/deit3_small_patch16_224",
+      "name": "deit3_small_patch16_224",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 88351312,
+      "downloads": 54,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/MiDaS-small",
+      "name": "MiDaS-small",
+      "task": "depth-estimation",
+      "file": "midas_small_256_fp16.tflite",
+      "size": 33507904,
+      "downloads": 54,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/efficientnet_b4",
+      "name": "efficientnet_b4",
+      "task": "image-classification",
+      "file": "efficientnet_b4.tflite",
+      "size": 77619192,
+      "downloads": 51,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/squeezenet1_0",
+      "name": "squeezenet1_0",
+      "task": "image-classification",
+      "file": "squeezenet1_0.tflite",
+      "size": 5006656,
+      "downloads": 51,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/RF-DETR-Nano-LiteRT",
+      "name": "RF-DETR-Nano-LiteRT",
+      "task": "object-detection",
+      "file": "rfdetr_graphA_fp16.tflite",
+      "size": 48634176,
+      "downloads": 51,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/deit_tiny_patch16_224",
+      "name": "deit_tiny_patch16_224",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 22978000,
+      "downloads": 50,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/pvt_v2_b1",
+      "name": "pvt_v2_b1",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 56160688,
+      "downloads": 50,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/Mimi",
+      "name": "Mimi",
+      "task": "unknown",
+      "file": "mimi_dec_tx_fp16.tflite",
+      "size": 50536800,
+      "downloads": 50,
+      "categories": [
+        "audio"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/convnext_small",
+      "name": "convnext_small",
+      "task": "image-classification",
+      "file": "convnext_small.tflite",
+      "size": 201201372,
+      "downloads": 49,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/Fast-Neural-Style-LiteRT",
+      "name": "Fast-Neural-Style-LiteRT",
+      "task": "image-to-image",
+      "file": "style_candy_fp16.tflite",
+      "size": 3482944,
+      "downloads": 49,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/regnet_y_400mf",
+      "name": "regnet_y_400mf",
+      "task": "image-classification",
+      "file": "regnet_y_400mf.tflite",
+      "size": 17829072,
+      "downloads": 46,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/GFPGAN-v1.4-LiteRT",
+      "name": "GFPGAN-v1.4-LiteRT",
+      "task": "image-to-image",
+      "file": "gfpgan_fp16.tflite",
+      "size": 431493712,
+      "downloads": 46,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/Nanbeige4.1-3B",
+      "name": "Nanbeige4.1-3B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 46,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Jan-nano",
+      "name": "Jan-nano",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 46,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/PP-OCRv5-LiteRT",
+      "name": "PP-OCRv5-LiteRT",
+      "task": "unknown",
+      "file": "ppocr_det_fp16.tflite",
+      "size": 10094464,
+      "downloads": 45,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/InternVL3_5-2B",
+      "name": "InternVL3_5-2B",
+      "task": "image-text-to-text",
+      "file": null,
+      "size": 0,
+      "downloads": 45,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/InternVL3-1B",
+      "name": "InternVL3-1B",
+      "task": "image-text-to-text",
+      "file": null,
+      "size": 0,
+      "downloads": 45,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/PaddleOCR-VL-1.6",
+      "name": "PaddleOCR-VL-1.6",
+      "task": "image-text-to-text",
+      "file": null,
+      "size": 0,
+      "downloads": 45,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/FasterRCNN-ResNet50-FPN",
+      "name": "FasterRCNN-ResNet50-FPN",
+      "task": "object-detection",
+      "file": "fasterrcnn_resnet50_fpn_backbone_body_dynamic_hw.tflite",
+      "size": 94445952,
+      "downloads": 44,
+      "categories": [
+        "web-classical-models",
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/SmolVLM2-2.2B",
+      "name": "SmolVLM2-2.2B",
+      "task": "image-text-to-text",
+      "file": null,
+      "size": 0,
+      "downloads": 44,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/inception_v3",
+      "name": "inception_v3",
+      "task": "image-classification",
+      "file": "inception_v3.tflite",
+      "size": 95524296,
+      "downloads": 43,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/SmolVLM-256M-Instruct",
+      "name": "SmolVLM-256M-Instruct",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 43,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Polaris-4B-Preview",
+      "name": "Polaris-4B-Preview",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 43,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/mobilevitv2_100",
+      "name": "mobilevitv2_100",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 19702160,
+      "downloads": 42,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/pvt_v2_b0",
+      "name": "pvt_v2_b0",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 14791728,
+      "downloads": 42,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/shufflenet_v2_x0_5",
+      "name": "shufflenet_v2_x0_5",
+      "task": "image-classification",
+      "file": "shufflenet_v2_x0_5.tflite",
+      "size": 5649692,
+      "downloads": 40,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/shufflenet_v2_x2_0",
+      "name": "shufflenet_v2_x2_0",
+      "task": "image-classification",
+      "file": "shufflenet_v2_x2_0.tflite",
+      "size": 29706980,
+      "downloads": 40,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/regnetx_080.tv2_in1k",
+      "name": "regnetx_080.tv2_in1k",
+      "task": "image-classification",
+      "file": "regnetx_080_fp32.tflite",
+      "size": 158233408,
+      "downloads": 40,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/mnasnet1_0",
+      "name": "mnasnet1_0",
+      "task": "image-classification",
+      "file": "mnasnet1_0.tflite",
+      "size": 17482592,
+      "downloads": 39,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/FastContext-1.0-4B-SFT",
+      "name": "FastContext-1.0-4B-SFT",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 39,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/resnext50_32x4d",
+      "name": "resnext50_32x4d",
+      "task": "image-classification",
+      "file": "resnext50_32x4d.tflite",
+      "size": 100477136,
+      "downloads": 38,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/swin_tiny_patch4_window7_224",
+      "name": "swin_tiny_patch4_window7_224",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 114467920,
+      "downloads": 38,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/swinv2_tiny_window8_256",
+      "name": "swinv2_tiny_window8_256",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 115573600,
+      "downloads": 38,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/vgg16",
+      "name": "vgg16",
+      "task": "image-classification",
+      "file": "vgg16.tflite",
+      "size": 553454480,
+      "downloads": 38,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/swin_tiny_patch4_window7_224.ms_in1k",
+      "name": "swin_tiny_patch4_window7_224.ms_in1k",
+      "task": "image-classification",
+      "file": "swin_tiny_patch4_window7_224_fp32.tflite",
+      "size": 115370288,
+      "downloads": 38,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/shufflenet_v2_x1_0",
+      "name": "shufflenet_v2_x1_0",
+      "task": "image-classification",
+      "file": "shufflenet_v2_x1_0.tflite",
+      "size": 9280484,
+      "downloads": 37,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/vgg11",
+      "name": "vgg11",
+      "task": "image-classification",
+      "file": "vgg11.tflite",
+      "size": 531470048,
+      "downloads": 37,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/yolox-tiny-litert",
+      "name": "yolox-tiny-litert",
+      "task": "object-detection",
+      "file": "yolox_tiny.tflite",
+      "size": 10394112,
+      "downloads": 37,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/yolox-s-litert",
+      "name": "yolox-s-litert",
+      "task": "object-detection",
+      "file": "yolox_s.tflite",
+      "size": 18219120,
+      "downloads": 37,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/wav2vec2-keyword-spotting",
+      "name": "wav2vec2-keyword-spotting",
+      "task": "audio-classification",
+      "file": "w2v2_frontend_fp16.tflite",
+      "size": 9246688,
+      "downloads": 37,
+      "categories": [
+        "audio"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/vgg11_bn",
+      "name": "vgg11_bn",
+      "task": "image-classification",
+      "file": "vgg11_bn.tflite",
+      "size": 531474536,
+      "downloads": 36,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/efficientdet",
+      "name": "efficientdet",
+      "task": "unknown",
+      "file": "efficientdet_lite0_detection.tflite",
+      "size": 4561184,
+      "downloads": 36,
+      "categories": [
+        "web-classical-models",
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/SigLIP2-base-patch16-224",
+      "name": "SigLIP2-base-patch16-224",
+      "task": "image-feature-extraction",
+      "file": "siglip2_base_224_fp16.tflite",
+      "size": 185437744,
+      "downloads": 36,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/vit_base_patch16_224",
+      "name": "vit_base_patch16_224",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 346378960,
+      "downloads": 35,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/swin_base_patch4_window7_224.ms_in1k",
+      "name": "swin_base_patch4_window7_224.ms_in1k",
+      "task": "image-classification",
+      "file": "swin_base_patch4_window7_224_fp32.tflite",
+      "size": 355730048,
+      "downloads": 35,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/xcit_tiny_24_p8_224",
+      "name": "xcit_tiny_24_p8_224",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 48841264,
+      "downloads": 34,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/Ministral-3-3B-Reasoning-2512",
+      "name": "Ministral-3-3B-Reasoning-2512",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 34,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/regnetx_160.tv2_in1k",
+      "name": "regnetx_160.tv2_in1k",
+      "task": "image-classification",
+      "file": "regnetx_160_fp32.tflite",
+      "size": 217029184,
+      "downloads": 33,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/regnetx_016.tv2_in1k",
+      "name": "regnetx_016.tv2_in1k",
+      "task": "image-classification",
+      "file": "regnetx_016_fp32.tflite",
+      "size": 36921280,
+      "downloads": 33,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/maxvit_tiny_tf_224.in1k",
+      "name": "maxvit_tiny_tf_224.in1k",
+      "task": "image-classification",
+      "file": "maxvit_tiny_tf_224_fp32.tflite",
+      "size": 123901072,
+      "downloads": 33,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/RAM-Plus-LiteRT",
+      "name": "RAM-Plus-LiteRT",
+      "task": "image-classification",
+      "file": "ram_reweight_fp16.tflite",
+      "size": 240240688,
+      "downloads": 33,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/resnext101_64x4d.tv_in1k",
+      "name": "resnext101_64x4d.tv_in1k",
+      "task": "image-classification",
+      "file": "resnext101_64x4d_fp32.tflite",
+      "size": 335132976,
+      "downloads": 32,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/Gemma2-2B-IT",
+      "name": "Gemma2-2B-IT",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 31,
+      "categories": [
+        "web-llm-models",
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/densenet161.tv_in1k",
+      "name": "densenet161.tv_in1k",
+      "task": "image-classification",
+      "file": "densenet161_fp32.tflite",
+      "size": 114809008,
+      "downloads": 31,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/vit_large_patch16_224.augreg_in21k_ft_in1k",
+      "name": "vit_large_patch16_224.augreg_in21k_ft_in1k",
+      "task": "image-classification",
+      "file": "vit_large_patch16_224_fp32.tflite",
+      "size": 1217094864,
+      "downloads": 30,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/swin_small_patch4_window7_224.ms_in1k",
+      "name": "swin_small_patch4_window7_224.ms_in1k",
+      "task": "image-classification",
+      "file": "swin_small_patch4_window7_224_fp32.tflite",
+      "size": 202274448,
+      "downloads": 30,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/regnetx_008.tv2_in1k",
+      "name": "regnetx_008.tv2_in1k",
+      "task": "image-classification",
+      "file": "regnetx_008_fp32.tflite",
+      "size": 29276016,
+      "downloads": 30,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/regnetx_004_tv.tv2_in1k",
+      "name": "regnetx_004_tv.tv2_in1k",
+      "task": "image-classification",
+      "file": "regnetx_004_tv_fp32.tflite",
+      "size": 22239664,
+      "downloads": 30,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/Depth-Anything-3-Small",
+      "name": "Depth-Anything-3-Small",
+      "task": "depth-estimation",
+      "file": "da3_small_gpu_fp16.tflite",
+      "size": 55035456,
+      "downloads": 30,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/Places365-ResNet18-LiteRT",
+      "name": "Places365-ResNet18-LiteRT",
+      "task": "image-classification",
+      "file": "places_fp16.tflite",
+      "size": 22775088,
+      "downloads": 30,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/vgg19",
+      "name": "vgg19",
+      "task": "image-classification",
+      "file": "vgg19.tflite",
+      "size": 574697824,
+      "downloads": 29,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/vit_tiny_patch16_224",
+      "name": "vit_tiny_patch16_224",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 22978000,
+      "downloads": 29,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/regnetx_032.tv2_in1k",
+      "name": "regnetx_032.tv2_in1k",
+      "task": "image-classification",
+      "file": "regnetx_032_fp32.tflite",
+      "size": 61257360,
+      "downloads": 29,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/densenet201.tv_in1k",
+      "name": "densenet201.tv_in1k",
+      "task": "image-classification",
+      "file": "densenet201_fp32.tflite",
+      "size": 80178656,
+      "downloads": 29,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/vgg13",
+      "name": "vgg13",
+      "task": "image-classification",
+      "file": "vgg13.tflite",
+      "size": 532211136,
+      "downloads": 28,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/vgg19_bn",
+      "name": "vgg19_bn",
+      "task": "image-classification",
+      "file": "vgg19_bn.tflite",
+      "size": 574706792,
+      "downloads": 28,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/yolox-nano-litert",
+      "name": "yolox-nano-litert",
+      "task": "object-detection",
+      "file": "yolox_nano.tflite",
+      "size": 2236912,
+      "downloads": 28,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/vit_base_patch32_224.augreg_in1k",
+      "name": "vit_base_patch32_224.augreg_in1k",
+      "task": "image-classification",
+      "file": "vit_base_patch32_224_fp32.tflite",
+      "size": 352842416,
+      "downloads": 28,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/resnext101_32x8d.tv_in1k",
+      "name": "resnext101_32x8d.tv_in1k",
+      "task": "image-classification",
+      "file": "resnext101_32x8d_fp32.tflite",
+      "size": 355639984,
+      "downloads": 28,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/lightweight-openpose",
+      "name": "lightweight-openpose",
+      "task": "keypoint-detection",
+      "file": "pose_256.tflite",
+      "size": 16405352,
+      "downloads": 28,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/RTMPose-Animal-AP10K-LiteRT",
+      "name": "RTMPose-Animal-AP10K-LiteRT",
+      "task": "keypoint-detection",
+      "file": "rtm_animal_fp16.tflite",
+      "size": 27526176,
+      "downloads": 28,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/MODNet-LiteRT",
+      "name": "MODNet-LiteRT",
+      "task": "image-segmentation",
+      "file": "modnet.tflite",
+      "size": 26166776,
+      "downloads": 28,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/PlantNet-300K-ResNet18-LiteRT",
+      "name": "PlantNet-300K-ResNet18-LiteRT",
+      "task": "image-classification",
+      "file": "plantnet.tflite",
+      "size": 46942600,
+      "downloads": 28,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/vgg13_bn",
+      "name": "vgg13_bn",
+      "task": "image-classification",
+      "file": "vgg13_bn.tflite",
+      "size": 532216744,
+      "downloads": 27,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/visformer_small",
+      "name": "visformer_small",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 161200176,
+      "downloads": 27,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/vit_small_patch16_224",
+      "name": "vit_small_patch16_224",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 88310992,
+      "downloads": 27,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/vit_base_patch16_224.augreg_in1k",
+      "name": "vit_base_patch16_224.augreg_in1k",
+      "task": "image-classification",
+      "file": "vit_base_patch16_224_fp32.tflite",
+      "size": 346216112,
+      "downloads": 27,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/regnetx_320.tv2_in1k",
+      "name": "regnetx_320.tv2_in1k",
+      "task": "image-classification",
+      "file": "regnetx_320_fp32.tflite",
+      "size": 431073392,
+      "downloads": 27,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/MI-GAN-512-Places2-LiteRT",
+      "name": "MI-GAN-512-Places2-LiteRT",
+      "task": "image-to-image",
+      "file": "migan_fp16.tflite",
+      "size": 16312640,
+      "downloads": 27,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/vgg16_bn",
+      "name": "vgg16_bn",
+      "task": "image-classification",
+      "file": "vgg16_bn.tflite",
+      "size": 553461768,
+      "downloads": 26,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/wide_resnet50_2",
+      "name": "wide_resnet50_2",
+      "task": "image-classification",
+      "file": "wide_resnet50_2.tflite",
+      "size": 275422720,
+      "downloads": 26,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/RTMPose-s-LiteRT",
+      "name": "RTMPose-s-LiteRT",
+      "task": "keypoint-detection",
+      "file": "rtmpose_s_fp16.tflite",
+      "size": 11139472,
+      "downloads": 26,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/Llama-3.2-3B",
+      "name": "Llama-3.2-3B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 26,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Llama-3.2-1B",
+      "name": "Llama-3.2-1B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 26,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/densenet169.tv_in1k",
+      "name": "densenet169.tv_in1k",
+      "task": "image-classification",
+      "file": "densenet169_fp32.tflite",
+      "size": 56700224,
+      "downloads": 25,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/PE-Core-base-patch16-224",
+      "name": "PE-Core-base-patch16-224",
+      "task": "image-feature-extraction",
+      "file": "pe_core_base_224_fp16.tflite",
+      "size": 187140896,
+      "downloads": 25,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/vit_large_patch32_384.orig_in21k_ft_in1k",
+      "name": "vit_large_patch32_384.orig_in21k_ft_in1k",
+      "task": "image-classification",
+      "file": "vit_large_patch32_384_fp32.tflite",
+      "size": 1226319056,
+      "downloads": 24,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/RTMW-m-WholeBody-LiteRT",
+      "name": "RTMW-m-WholeBody-LiteRT",
+      "task": "keypoint-detection",
+      "file": "rtmw_fp16.tflite",
+      "size": 66137312,
+      "downloads": 23,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/NAFNet-GoPro-width32-LiteRT",
+      "name": "NAFNet-GoPro-width32-LiteRT",
+      "task": "image-to-image",
+      "file": "nafnet_fp16.tflite",
+      "size": 38314240,
+      "downloads": 23,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/YuNet-Face-LiteRT",
+      "name": "YuNet-Face-LiteRT",
+      "task": "object-detection",
+      "file": "yunet_fp16.tflite",
+      "size": 256228,
+      "downloads": 22,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/NIMA-LiteRT",
+      "name": "NIMA-LiteRT",
+      "task": "image-classification",
+      "file": "nima_aesthetic_fp16.tflite",
+      "size": 6448632,
+      "downloads": 22,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/Kokoro-G2P-en-US",
+      "name": "Kokoro-G2P-en-US",
+      "task": "text-to-speech",
+      "file": "dp_g2p_litert.tflite",
+      "size": 50969672,
+      "downloads": 22,
+      "categories": [
+        "audio"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/CREPE-pitch-LiteRT",
+      "name": "CREPE-pitch-LiteRT",
+      "task": "audio-classification",
+      "file": "crepe_full_fp16.tflite",
+      "size": 44526768,
+      "downloads": 22,
+      "categories": [
+        "audio"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/Silent-Face-Anti-Spoofing-LiteRT",
+      "name": "Silent-Face-Anti-Spoofing-LiteRT",
+      "task": "image-classification",
+      "file": "silentface.tflite",
+      "size": 1850744,
+      "downloads": 21,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/NAFNet-SIDD-width32-LiteRT",
+      "name": "NAFNet-SIDD-width32-LiteRT",
+      "task": "image-to-image",
+      "file": "nafnet_sidd_width32_fp16.tflite",
+      "size": 62454048,
+      "downloads": 21,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/D-FINE-S-LiteRT",
+      "name": "D-FINE-S-LiteRT",
+      "task": "object-detection",
+      "file": "dfine_graphA_fp16.tflite",
+      "size": 12974032,
+      "downloads": 21,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/Ovis2.5-2B",
+      "name": "Ovis2.5-2B",
+      "task": "image-text-to-text",
+      "file": null,
+      "size": 0,
+      "downloads": 21,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Ultra-Fast-Lane-Detection-LiteRT",
+      "name": "Ultra-Fast-Lane-Detection-LiteRT",
+      "task": "image-segmentation",
+      "file": "ufld.tflite",
+      "size": 178112020,
+      "downloads": 20,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/M-LSD-tiny-LiteRT",
+      "name": "M-LSD-tiny-LiteRT",
+      "task": "image-segmentation",
+      "file": "mlsd_fp16.tflite",
+      "size": 1389952,
+      "downloads": 20,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/L2CS-Gaze360-LiteRT",
+      "name": "L2CS-Gaze360-LiteRT",
+      "task": "image-classification",
+      "file": "gaze_fp16.tflite",
+      "size": 47868896,
+      "downloads": 20,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/YOLACT-ResNet50-LiteRT",
+      "name": "YOLACT-ResNet50-LiteRT",
+      "task": "image-segmentation",
+      "file": "yolact.tflite",
+      "size": 124597956,
+      "downloads": 20,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/PANNs-CNN14-AudioSet-LiteRT",
+      "name": "PANNs-CNN14-AudioSet-LiteRT",
+      "task": "audio-classification",
+      "file": "cnn14_audioset_fp16.tflite",
+      "size": 161533712,
+      "downloads": 20,
+      "categories": [
+        "audio"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/MedGemma-1.5-4B-IT",
+      "name": "MedGemma-1.5-4B-IT",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 20,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/RT-DETRv2-S-LiteRT",
+      "name": "RT-DETRv2-S-LiteRT",
+      "task": "object-detection",
+      "file": "rtdetr_graphA_fp16.tflite",
+      "size": 33761568,
+      "downloads": 19,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/Speaker-Diarization-LiteRT",
+      "name": "Speaker-Diarization-LiteRT",
+      "task": "automatic-speech-recognition",
+      "file": "wespeaker_emb_fp16.tflite",
+      "size": 13352192,
+      "downloads": 19,
+      "categories": [
+        "audio"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/DehazeFormer-MCT-LiteRT",
+      "name": "DehazeFormer-MCT-LiteRT",
+      "task": "image-to-image",
+      "file": "dehazeformer_base.tflite",
+      "size": 16777548,
+      "downloads": 18,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/RWKV-7-World-0.1B-LiteRT",
+      "name": "RWKV-7-World-0.1B-LiteRT",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 18,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/ormbg-LiteRT",
+      "name": "ormbg-LiteRT",
+      "task": "image-segmentation",
+      "file": "ormbg.tflite",
+      "size": 176240148,
+      "downloads": 17,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/HSEmotion-B0-LiteRT",
+      "name": "HSEmotion-B0-LiteRT",
+      "task": "image-classification",
+      "file": "hsemotion_b0_fp16.tflite",
+      "size": 8291808,
+      "downloads": 17,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/DIS-ISNet-LiteRT",
+      "name": "DIS-ISNet-LiteRT",
+      "task": "image-segmentation",
+      "file": "dis.tflite",
+      "size": 176223448,
+      "downloads": 17,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/DewarpNet-LiteRT",
+      "name": "DewarpNet-LiteRT",
+      "task": "image-to-image",
+      "file": "dewarp.tflite",
+      "size": 188852928,
+      "downloads": 16,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/Qwen3-Embedding-0.6B-LiteRT",
+      "name": "Qwen3-Embedding-0.6B-LiteRT",
+      "task": "sentence-similarity",
+      "file": "qwen3emb_gpu_fp16.tflite",
+      "size": 881725376,
+      "downloads": 16,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/Qwen3-Reranker-0.6B-LiteRT",
+      "name": "Qwen3-Reranker-0.6B-LiteRT",
+      "task": "text-ranking",
+      "file": "qwen3rerank_gpu_fp16.tflite",
+      "size": 882057488,
+      "downloads": 16,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/6DRepNet-HeadPose-LiteRT",
+      "name": "6DRepNet-HeadPose-LiteRT",
+      "task": "image-classification",
+      "file": "6drepnet.tflite",
+      "size": 157328736,
+      "downloads": 15,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/repvit_m0_9",
+      "name": "repvit_m0_9",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 22025632,
+      "downloads": 14,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/vit_huge_patch14_clip_336.laion2b_ft_in12k_in1k",
+      "name": "vit_huge_patch14_clip_336.laion2b_ft_in12k_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 2529429184,
+      "downloads": 14,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/Vision-RWKV-S-LiteRT",
+      "name": "Vision-RWKV-S-LiteRT",
+      "task": "image-classification",
+      "file": "vrwkv_s_fp16.tflite",
+      "size": 48220560,
+      "downloads": 14,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/SINet-V2-Camouflage-LiteRT",
+      "name": "SINet-V2-Camouflage-LiteRT",
+      "task": "image-segmentation",
+      "file": "sinet.tflite",
+      "size": 99929960,
+      "downloads": 14,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/DINOv2-ViT-S14-LiteRT",
+      "name": "DINOv2-ViT-S14-LiteRT",
+      "task": "image-feature-extraction",
+      "file": "dinov2_s_fp16.tflite",
+      "size": 44893248,
+      "downloads": 14,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/MoViNet-A0-Stream-LiteRT",
+      "name": "MoViNet-A0-Stream-LiteRT",
+      "task": "video-classification",
+      "file": "movinet_a0_stream.tflite",
+      "size": 15131688,
+      "downloads": 14,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/TwinLiteNet-LiteRT",
+      "name": "TwinLiteNet-LiteRT",
+      "task": "image-segmentation",
+      "file": "twinlite.tflite",
+      "size": 3084552,
+      "downloads": 13,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/PIDNet-S-Cityscapes-LiteRT",
+      "name": "PIDNet-S-Cityscapes-LiteRT",
+      "task": "image-segmentation",
+      "file": "pidnet_s.tflite",
+      "size": 30645332,
+      "downloads": 13,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/EDSR-x4-LiteRT",
+      "name": "EDSR-x4-LiteRT",
+      "task": "image-to-image",
+      "file": "edsr.tflite",
+      "size": 7714836,
+      "downloads": 13,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/BiSeNet-Face-Parsing-LiteRT",
+      "name": "BiSeNet-Face-Parsing-LiteRT",
+      "task": "image-segmentation",
+      "file": "faceparsing.tflite",
+      "size": 52639204,
+      "downloads": 13,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/CMGAN-LiteRT",
+      "name": "CMGAN-LiteRT",
+      "task": "audio-to-audio",
+      "file": "cmgan_fp16.tflite",
+      "size": 4227776,
+      "downloads": 13,
+      "categories": [
+        "audio"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/gcvit_tiny",
+      "name": "gcvit_tiny",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 136955488,
+      "downloads": 12,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/beit_large_patch16_384.in22k_ft_in22k_in1k",
+      "name": "beit_large_patch16_384.in22k_ft_in22k_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 1727890784,
+      "downloads": 12,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/Cloth-Segmentation-U2Net-LiteRT",
+      "name": "Cloth-Segmentation-U2Net-LiteRT",
+      "task": "image-segmentation",
+      "file": "clothseg.tflite",
+      "size": 176300680,
+      "downloads": 12,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/3DDFA-V2-LiteRT",
+      "name": "3DDFA-V2-LiteRT",
+      "task": "keypoint-detection",
+      "file": "tddfa_mb1_fp16.tflite",
+      "size": 6587808,
+      "downloads": 12,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/Basic-Pitch-LiteRT",
+      "name": "Basic-Pitch-LiteRT",
+      "task": "audio-classification",
+      "file": "basicpitch.tflite",
+      "size": 842628,
+      "downloads": 12,
+      "categories": [
+        "audio"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "audio"
+    },
+    {
+      "id": "litert-community/eva02_large_patch14_448.mim_m38m_ft_in22k_in1k",
+      "name": "eva02_large_patch14_448.mim_m38m_ft_in22k_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 1220391008,
+      "downloads": 11,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/eva02_large_patch14_448.mim_m38m_ft_in1k",
+      "name": "eva02_large_patch14_448.mim_m38m_ft_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 1220391008,
+      "downloads": 11,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/eva_giant_patch14_224.clip_ft_in1k",
+      "name": "eva_giant_patch14_224.clip_ft_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 4050342208,
+      "downloads": 11,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/U2Net-Portrait-Sketch-LiteRT",
+      "name": "U2Net-Portrait-Sketch-LiteRT",
+      "task": "image-to-image",
+      "file": "portrait.tflite",
+      "size": 176124376,
+      "downloads": 11,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/RTMPose-Face-WFLW-LiteRT",
+      "name": "RTMPose-Face-WFLW-LiteRT",
+      "task": "keypoint-detection",
+      "file": "rtm_face_fp16.tflite",
+      "size": 33622896,
+      "downloads": 11,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/pvt_v2_b2",
+      "name": "pvt_v2_b2",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 101599392,
+      "downloads": 10,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/eva02_base_patch14_448.mim_in22k_ft_in1k",
+      "name": "eva02_base_patch14_448.mim_in22k_ft_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 348872784,
+      "downloads": 10,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/CPGA-Net-LowLight-LiteRT",
+      "name": "CPGA-Net-LowLight-LiteRT",
+      "task": "image-to-image",
+      "file": "cpga_fp16.tflite",
+      "size": 93820,
+      "downloads": 10,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/InternVL3_5-1B",
+      "name": "InternVL3_5-1B",
+      "task": "image-text-to-text",
+      "file": null,
+      "size": 0,
+      "downloads": 10,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/convnext_atto",
+      "name": "convnext_atto",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 14825808,
+      "downloads": 9,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/eva02_large_patch14_448.mim_in22k_ft_in22k_in1k",
+      "name": "eva02_large_patch14_448.mim_in22k_ft_in22k_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 1220391008,
+      "downloads": 9,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/beit_large_patch16_512.in22k_ft_in22k_in1k",
+      "name": "beit_large_patch16_512.in22k_ft_in22k_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 2830279920,
+      "downloads": 9,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/maxvit_xlarge_tf_512.in21k_ft_in1k",
+      "name": "maxvit_xlarge_tf_512.in21k_ft_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 1905705216,
+      "downloads": 9,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/eva_giant_patch14_560.m30m_ft_in22k_in1k",
+      "name": "eva_giant_patch14_560.m30m_ft_in22k_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 4057911616,
+      "downloads": 8,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/eva_large_patch14_336.in22k_ft_in1k",
+      "name": "eva_large_patch14_336.in22k_ft_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 1217915280,
+      "downloads": 8,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/convnext_xxlarge.clip_laion2b_soup_ft_in1k",
+      "name": "convnext_xxlarge.clip_laion2b_soup_ft_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 3385263872,
+      "downloads": 8,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/eva_large_patch14_196.in22k_ft_in22k_in1k",
+      "name": "eva_large_patch14_196.in22k_ft_in22k_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 1216358800,
+      "downloads": 8,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/eva_giant_patch14_336.m30m_ft_in22k_in1k",
+      "name": "eva_giant_patch14_336.m30m_ft_in22k_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 4052144448,
+      "downloads": 7,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/eva02_base_patch14_448.mim_in22k_ft_in22k_in1k",
+      "name": "eva02_base_patch14_448.mim_in22k_ft_in22k_in1k",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 348872784,
+      "downloads": 7,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/InternVL3_5-4B",
+      "name": "InternVL3_5-4B",
+      "task": "image-text-to-text",
+      "file": null,
+      "size": 0,
+      "downloads": 7,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/deit_small_patch16_224",
+      "name": "deit_small_patch16_224",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 88212896,
+      "downloads": 6,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/mobilevitv2_125",
+      "name": "mobilevitv2_125",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 29965616,
+      "downloads": 6,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/twins_pcpvt_small",
+      "name": "twins_pcpvt_small",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 96550800,
+      "downloads": 6,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/mobilevitv2_050",
+      "name": "mobilevitv2_050",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 5557232,
+      "downloads": 5,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/deeplabv3_resnet50",
+      "name": "deeplabv3_resnet50",
+      "task": "image-segmentation",
+      "file": "deeplabv3_resnet50.tflite",
+      "size": 158472352,
+      "downloads": 5,
+      "categories": [
+        "web-classical-models",
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/fcn_resnet50",
+      "name": "fcn_resnet50",
+      "task": "image-segmentation",
+      "file": "fcn_resnet50.tflite",
+      "size": 131746976,
+      "downloads": 4,
+      "categories": [
+        "web-classical-models",
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/gcvit_xxtiny",
+      "name": "gcvit_xxtiny",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 55762032,
+      "downloads": 3,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/swin_small_patch4_window7_224",
+      "name": "swin_small_patch4_window7_224",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 202264672,
+      "downloads": 3,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/fastvit_t8",
+      "name": "fastvit_t8",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 16151584,
+      "downloads": 2,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/deeplabv3_resnet101",
+      "name": "deeplabv3_resnet101",
+      "task": "image-segmentation",
+      "file": "deeplabv3_resnet101.tflite",
+      "size": 234359552,
+      "downloads": 2,
+      "categories": [
+        "vision-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "vision-models"
+    },
+    {
+      "id": "litert-community/maxvit_tiny_rw_224",
+      "name": "maxvit_tiny_rw_224",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 117852416,
+      "downloads": 1,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/swinv2_small_window8_256",
+      "name": "swinv2_small_window8_256",
+      "task": "image-classification",
+      "file": "model.tflite",
+      "size": 205077264,
+      "downloads": 1,
+      "categories": [
+        "web-classical-models",
+        "vision-models",
+        "image-classification-models"
+      ],
+      "webArtifact": true,
+      "gated": false,
+      "category": "web-classical-models"
+    },
+    {
+      "id": "litert-community/MedGemma-27B-IT",
+      "name": "MedGemma-27B-IT",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 0,
+      "categories": [
+        "web-llm-models",
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/Gemma3-4B-IT",
+      "name": "Gemma3-4B-IT",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 0,
+      "categories": [
+        "web-llm-models",
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/Gemma3-12B-IT",
+      "name": "Gemma3-12B-IT",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 0,
+      "categories": [
+        "web-llm-models",
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/Gemma3-27B-IT",
+      "name": "Gemma3-27B-IT",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 0,
+      "categories": [
+        "web-llm-models",
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/TranslateGemma-4B-IT",
+      "name": "TranslateGemma-4B-IT",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 0,
+      "categories": [
+        "web-llm-models",
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/TranslateGemma-12B-IT",
+      "name": "TranslateGemma-12B-IT",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 0,
+      "categories": [
+        "web-llm-models",
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/TranslateGemma-27B-IT",
+      "name": "TranslateGemma-27B-IT",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 0,
+      "categories": [
+        "web-llm-models",
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "web-llm-models"
+    },
+    {
+      "id": "litert-community/gemma3-1b-ft-text-to-sql",
+      "name": "gemma3-1b-ft-text-to-sql",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 0,
+      "categories": [
+        "genai",
+        "gemma-family"
+      ],
+      "webArtifact": false,
+      "gated": "auto",
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/functiongemma-mobile-actions_q8_ekv1024.litertlm",
+      "name": "functiongemma-mobile-actions_q8_ekv1024.litertlm",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 0,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    },
+    {
+      "id": "litert-community/MiniCPM5-1B",
+      "name": "MiniCPM5-1B",
+      "task": "text-generation",
+      "file": null,
+      "size": 0,
+      "downloads": 0,
+      "categories": [
+        "genai"
+      ],
+      "webArtifact": false,
+      "gated": false,
+      "category": "genai"
+    }
+  ]
+}

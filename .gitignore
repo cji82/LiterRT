@@ -1,0 +1,8 @@
+node_modules/
+dist/
+# manifest는 커밋하지 않음 (로컬 캐시 메타)
+public/models/**
+!public/models/.gitkeep
+.DS_Store
+.env
+.env.local

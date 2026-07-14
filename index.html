@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LiteRT 모델 플레이그라운드</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>LiteRT 모델 플레이그라운드</h1>
+        <p>
+          <a href="https://huggingface.co/litert-community" target="_blank" rel="noreferrer">litert-community</a>
+          모델을 <a href="https://huggingface.co/litert-community/collections" target="_blank" rel="noreferrer">HF 컬렉션</a> 카테고리별로 선택해 브라우저에서 실행합니다.
+        </p>
+      </header>
+
+      <section id="init-panel" class="init-panel">
+        <div class="init-header">
+          <h2>초기화 중</h2>
+          <span id="init-percent" class="init-percent">0%</span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div id="progress-bar" class="progress-bar"></div>
+        </div>
+        <p id="init-detail" class="init-detail">준비 중...</p>
+        <ul id="init-steps" class="init-steps"></ul>
+      </section>
+
+      <section class="model-panel">
+        <h2>1. 카테고리 & 모델 선택</h2>
+        <div class="model-filters">
+          <label>
+            <span>카테고리</span>
+            <select id="task-filter" aria-label="카테고리"></select>
+          </label>
+          <label class="grow">
+            <span>모델 검색</span>
+            <input id="model-search" type="search" placeholder="검색..." />
+          </label>
+        </div>
+        <aside id="category-desc" class="category-desc" aria-live="polite"></aside>
+        <label class="model-select-wrap">
+          <span>모델</span>
+          <select id="model-select" aria-label="모델 선택" disabled>
+            <option>카탈로그 로딩 중...</option>
+          </select>
+        </label>
+        <div class="model-actions">
+          <button id="load-model-btn" type="button" disabled>모델 로드</button>
+          <a id="model-hub-link" href="https://huggingface.co/litert-community" target="_blank" rel="noreferrer">HF 페이지</a>
+        </div>
+        <div id="model-info" class="model-info">모델 정보를 불러오는 중...</div>
+      </section>
+
+  <section id="panel-vision" class="task-panel">
+        <h2 id="vision-panel-title">2. 비전 모델 테스트</h2>
+        <p id="vision-panel-hint" class="task-hint"></p>
+        <div class="controls">
+          <label class="file-input">
+            <span>이미지 선택</span>
+            <input id="file-input" type="file" accept="image/*" />
+          </label>
+          <button id="run-btn" type="button" disabled>추론 실행</button>
+          <select id="accelerator" aria-label="가속기 선택">
+            <option value="webgpu" selected>WebGPU</option>
+            <option value="wasm">WASM (CPU)</option>
+          </select>
+        </div>
+        <div class="preview-stack">
+          <img id="preview" alt="미리보기" />
+          <div id="output-overlay" class="output-overlay-wrap"></div>
+        </div>
+        <section class="results">
+          <h3 id="results-title">결과</h3>
+          <div id="results-output"></div>
+        </section>
+      </section>
+
+      <section id="panel-audio" class="task-panel" hidden>
+        <h2 id="audio-panel-title">2. Audio 테스트</h2>
+        <p id="audio-panel-hint" class="task-hint">
+          wav/mp3 등을 올려 파형 입력이 가능한 모델을 실행합니다. ASR 텍스트 디코딩은 아직 제한적입니다.
+        </p>
+        <div class="controls">
+          <label class="file-input">
+            <span>오디오 선택</span>
+            <input id="audio-file-input" type="file" accept="audio/*,.wav,.mp3,.ogg,.flac" />
+          </label>
+          <button id="audio-run-btn" type="button" disabled>추론 실행</button>
+          <select id="audio-accelerator" aria-label="오디오 가속기">
+            <option value="webgpu" selected>WebGPU</option>
+            <option value="wasm">WASM (CPU)</option>
+          </select>
+        </div>
+        <audio id="audio-preview" controls class="audio-preview"></audio>
+        <p id="audio-meta" class="task-hint"></p>
+        <section class="results">
+          <h3>결과</h3>
+          <div id="audio-results-output"></div>
+        </section>
+      </section>
+
+      <section id="panel-placeholder" class="task-panel" hidden>
+        <h2 id="placeholder-title">2. 준비 중</h2>
+        <p id="placeholder-body" class="task-hint"></p>
+      </section>
+
+      <section id="panel-chat" class="task-panel" hidden>
+        <h2>2. Text Generation (Chat) 테스트</h2>
+        <p class="task-hint">
+          <a href="https://huggingface.co/spaces/tylermullen/Gemma4" target="_blank" rel="noreferrer">Gemma4 Space</a>
+          와 같이 LiteRT-LM으로 브라우저에서 채팅합니다.
+        </p>
+        <div id="chat-log" class="chat-log" aria-live="polite"></div>
+        <form id="chat-form" class="chat-form">
+          <input id="chat-input" type="text" placeholder="메시지를 입력하세요..." disabled />
+          <button id="chat-send-btn" type="submit" disabled>전송</button>
+        </form>
+      </section>
+
+      <div id="status" class="status">초기화 중...</div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

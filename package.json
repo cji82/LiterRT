@@ -1,0 +1,28 @@
+{
+  "name": "litert-js-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/copy-wasm.mjs",
+    "download-model": "node scripts/download-model.mjs",
+    "fetch-catalog": "node scripts/fetch-catalog.mjs",
+    "fetch-catalog:force": "node scripts/fetch-catalog.mjs --force",
+    "fetch-catalog:meta": "node scripts/fetch-catalog.mjs --meta",
+    "dev": "vite",
+    "dev:refresh": "npm run fetch-catalog:force && vite",
+    "build": "npm run download-model && npm run fetch-catalog && vite build",
+    "preview": "vite preview",
+    "deploy:preview": "npm run build && vite preview --host"
+  },
+  "dependencies": {
+    "@litert-lm/core": "^0.14.0",
+    "@litertjs/core": "^2.5.2",
+    "@litertjs/tfjs-interop": "^2.5.0",
+    "@tensorflow/tfjs": "^4.22.0",
+    "@tensorflow/tfjs-backend-webgpu": "^4.22.0"
+  },
+  "devDependencies": {
+    "vite": "^6.3.5"
+  }
+}
