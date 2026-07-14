@@ -1,5 +1,12 @@
 import * as tf from '@tensorflow/tfjs';
 
+function escapeHtml(text) {
+  return String(text)
+    .replaceAll('&', '&amp;')
+    .replaceAll('<', '&lt;')
+    .replaceAll('>', '&gt;')
+    .replaceAll('"', '&quot;');
+}
 function tensorStats(tensor) {
   const data = tensor.dataSync();
   let min = Infinity;
@@ -88,11 +95,23 @@ export async function renderVisionOutput({mode, outputs, labels, previewEl, over
     tf.dispose(top);
 
     const ol = document.createElement('ol');
+    ol.className = 'pred-list';
+    const scores = Array.from(values);
+    const looksLikeProb = scores.every((v) => v >= 0 && v <= 1.0001);
+    const maxScore = Math.max(...scores, 1e-9);
+
     for (let i = 0; i < topK; i++) {
-      const pct = (values[i] * 100).toFixed(1);
+      const score = scores[i];
+      const displayPct = looksLikeProb ? score * 100 : (score / maxScore) * 100;
+      const barPct = Math.max(0, Math.min(100, displayPct));
       const label = labels?.[indices[i]] ?? `class_${indices[i]}`;
       const li = document.createElement('li');
-      li.innerHTML = `${label}: <strong>${pct}%</strong><span class="bar" style="width:${pct}px"></span>`;
+      li.className = 'pred-item';
+      li.innerHTML = [
+        `<div class="pred-meta"><span class="pred-label">${escapeHtml(label)}</span>`,
+        `<strong class="pred-score">${looksLikeProb ? `${barPct.toFixed(1)}%` : score.toFixed(3)}</strong></div>`,
+        `<div class="pred-track" aria-hidden="true"><span class="pred-bar" style="width:${barPct.toFixed(1)}%"></span></div>`,
+      ].join('');
       ol.appendChild(li);
     }
     resultsEl.appendChild(ol);
